@@ -1,0 +1,7 @@
+{
+  "name": "Noks Expense",
+  "description": "A comprehensive personal finance tracker with AI-powered receipt scanning and insightful data visualizations to manage your daily income and expenses.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
